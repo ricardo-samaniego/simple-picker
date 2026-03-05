@@ -1,0 +1,13 @@
+/* Design Tokens for Simple Picker */
+
+:root {
+  /* Colors — amber (primary), teal (secondary), stone (neutral) */
+  --color-primary: amber;
+  --color-secondary: teal;
+  --color-neutral: stone;
+
+  /* Typography */
+  --font-heading: 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}

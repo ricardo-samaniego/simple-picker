@@ -1,0 +1,33 @@
+api:
+  axios-layer:
+    description: Axios setup, envelope responses, services, config
+  express-server:
+    description: Express entry, routes, db pool, response envelope
+
+global:
+  entry-setup:
+    description: index.js and App.js structure, StrictMode, providers
+  naming-conventions:
+    description: File, component, variable, constant naming
+  project-structure:
+    description: src/ folders (components, pages, services, hooks, utils)
+  tech-stack:
+    description: PERN stack — Vite/CRA, Tailwind or CSS; Express, TypeScript or JS; PostgreSQL
+
+javascript:
+  auth:
+    description: Auth context, protected routes, token interceptor
+  error-handling:
+    description: API errors, toasts, error boundaries
+  forms:
+    description: Controlled inputs, validation, error display
+  react-components:
+    description: Function components, Tailwind or CSS, props, exports
+  routing:
+    description: React Router setup, routes, lazy loading
+  state-management:
+    description: useState, useReducer, Context, avoid extra libs
+
+testing:
+  testing-library:
+    description: Vitest/Jest + Testing Library; query priority, userEvent, behavior

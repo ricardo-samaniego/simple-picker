@@ -1,0 +1,138 @@
+{
+  "nav": {
+    "appName": "Simple Picker"
+  },
+  "common": {
+    "loading": "Loading...",
+    "cancel": "Cancel",
+    "back": "Back",
+    "save": "Save",
+    "ok": "OK",
+    "dismiss": "Dismiss"
+  },
+  "orderList": {
+    "title": "Order List",
+    "subtitle": "Browse and manage orders by status",
+    "pending": "Pending",
+    "inProgress": "In Progress",
+    "served": "Served",
+    "cancelled": "Cancelled",
+    "noOrders": "No orders in this tab",
+    "loading": "Loading…",
+    "take": "Take",
+    "continuePicking": "Continue picking",
+    "releaseOrder": "Release order",
+    "resendToPending": "Resend to Pending",
+    "cancel": "Cancel",
+    "cancelOrder": "Cancel order",
+    "cancelOrderInProgress": "Cancel order in progress",
+    "keepOrder": "Keep order",
+    "cancelConfirm": "Are you sure you want to cancel this order? It will move to Cancelled.",
+    "cancelConfirmInProgress": "Before cancelling, return any picked goods to their original locations. The order progress will be reset and the order will move to Cancelled.",
+    "lines": "{{served}}/{{total}} lines",
+    "scanProduct": "Scan product",
+    "scanLocation": "Scan location",
+    "blocked": "Blocked",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Warehouse progress and quick access",
+    "warehouseProgress": "Warehouse progress",
+    "ordersPending": "Orders pending",
+    "completedToday": "Completed today",
+    "cancelledToday": "Cancelled today",
+    "receivedToday": "Received today",
+    "orderList": "Order List",
+    "orderListDesc": "Browse and manage orders",
+    "orderImport": "Order Import",
+    "orderImportDesc": "Load orders from JSON"
+  },
+  "picking": {
+    "back": "Back",
+    "orderComplete": "Order complete",
+    "orderCompleteDesc": "All items have been picked. You will return to the order list.",
+    "scanProduct": "Scan product",
+    "scanLocation": "Scan location",
+    "priority": "Priority",
+    "servedOrdered": "served / ordered",
+    "location": "Location",
+    "barcodeLabel": "Barcode scan input"
+  },
+  "errors": {
+    "unexpected": "An unexpected error occurred.",
+    "invalidScan": "Invalid scan. The scanned barcode does not match the current line.",
+    "failedUpdatePick": "Failed to update pick quantity",
+    "failedCompleteOrder": "Failed to complete order",
+    "failedReleaseOrder": "Failed to release order"
+  },
+  "import": {
+    "invalidJson": "Not a valid JSON file.",
+    "title": "Order Import",
+    "subtitle": "Load orders from a JSON file",
+    "dragDrop": "Drag a JSON order file here, or click to select",
+    "import": "Import",
+    "importing": "Importing…",
+    "importFailed": "Import failed",
+    "returnToList": "You will be returned to the order list.",
+    "orderImported": "1 order imported",
+    "ordersImported": "{{count}} orders imported",
+    "clearFile": "Clear file"
+  },
+  "login": {
+    "title": "Simple Picker",
+    "subtitle": "Sign in to continue",
+    "username": "Username",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signingIn": "Signing in...",
+    "loginFailed": "Login failed"
+  },
+  "userMenu": {
+    "language": "Language",
+    "passwordChange": "Password change",
+    "manageUsers": "Manage users",
+    "logout": "Logout",
+    "administrator": "Administrator",
+    "operator": "Operator",
+    "languages": {
+      "en": "English",
+      "es": "Español",
+      "pt": "Português"
+    }
+  },
+  "passwordChange": {
+    "title": "Change password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm new password",
+    "changePassword": "Change password",
+    "changing": "Changing...",
+    "newPasswordsMismatch": "New passwords do not match",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "failed": "Password change failed"
+  },
+  "userManagement": {
+    "title": "Manage users",
+    "addUser": "Add user",
+    "edit": "Edit",
+    "delete": "Delete",
+    "username": "Username",
+    "displayName": "Display name",
+    "password": "Password",
+    "passwordHint": "(leave blank to keep current)",
+    "profile": "Profile",
+    "operator": "Operator",
+    "administrator": "Administrator",
+    "createUser": "Create user",
+    "save": "Save",
+    "saving": "Saving...",
+    "deleteConfirm": "Delete user \"{{displayName}}\" ({{username}})?",
+    "failedLoad": "Failed to load users",
+    "failedCreate": "Failed to create user",
+    "failedUpdate": "Failed to update user",
+    "failedDelete": "Failed to delete user"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "nav": {
+    "appName": "Simple Picker"
+  },
+  "common": {
+    "loading": "A carregar...",
+    "cancel": "Cancelar",
+    "back": "Voltar",
+    "save": "Guardar",
+    "ok": "OK",
+    "dismiss": "Dispensar"
+  },
+  "orderList": {
+    "title": "Lista de pedidos",
+    "subtitle": "Explorar e gerir pedidos por estado",
+    "pending": "Pendente",
+    "inProgress": "Em curso",
+    "served": "Servido",
+    "cancelled": "Cancelado",
+    "noOrders": "Sem pedidos neste separador",
+    "loading": "A carregar…",
+    "take": "Tomar",
+    "continuePicking": "Continuar picking",
+    "releaseOrder": "Libertar pedido",
+    "resendToPending": "Reenviar para pendente",
+    "cancel": "Cancelar",
+    "cancelOrder": "Cancelar pedido",
+    "cancelOrderInProgress": "Cancelar pedido em curso",
+    "keepOrder": "Manter pedido",
+    "cancelConfirm": "Tem a certeza de que deseja cancelar este pedido? Será movido para Cancelado.",
+    "cancelConfirmInProgress": "Antes de cancelar, devolva os artigos recolhidos à sua localização original. O progresso do pedido será reposto e o pedido será movido para Cancelado.",
+    "lines": "{{served}}/{{total}} linhas",
+    "scanProduct": "Escanear produto",
+    "scanLocation": "Escanear localização",
+    "blocked": "Bloqueado",
+    "high": "Alta",
+    "medium": "Média",
+    "low": "Baixa"
+  },
+  "dashboard": {
+    "title": "Painel",
+    "subtitle": "Progresso do armazém e acesso rápido",
+    "warehouseProgress": "Progresso do armazém",
+    "ordersPending": "Pedidos pendentes",
+    "completedToday": "Completados hoje",
+    "cancelledToday": "Cancelados hoje",
+    "receivedToday": "Recebidos hoje",
+    "orderList": "Lista de pedidos",
+    "orderListDesc": "Explorar e gerir pedidos",
+    "orderImport": "Importar pedidos",
+    "orderImportDesc": "Carregar pedidos de JSON"
+  },
+  "picking": {
+    "back": "Voltar",
+    "orderComplete": "Pedido concluído",
+    "orderCompleteDesc": "Todos os artigos foram recolhidos. Voltar à lista de pedidos.",
+    "scanProduct": "Escanear produto",
+    "scanLocation": "Escanear localização",
+    "priority": "Prioridade",
+    "servedOrdered": "servido / pedido",
+    "location": "Localização",
+    "barcodeLabel": "Entrada de digitalização de código de barras"
+  },
+  "errors": {
+    "unexpected": "Ocorreu um erro inesperado.",
+    "invalidScan": "Digitalização inválida. O código de barras digitalizado não corresponde à linha atual.",
+    "failedUpdatePick": "Falha ao atualizar quantidade recolhida",
+    "failedCompleteOrder": "Falha ao concluir pedido",
+    "failedReleaseOrder": "Falha ao libertar pedido"
+  },
+  "import": {
+    "invalidJson": "Não é um ficheiro JSON válido.",
+    "title": "Importar pedidos",
+    "subtitle": "Carregar pedidos de um ficheiro JSON",
+    "dragDrop": "Arraste um ficheiro JSON de pedidos aqui ou clique para selecionar",
+    "import": "Importar",
+    "importing": "A importar…",
+    "importFailed": "Falha na importação",
+    "returnToList": "Voltará à lista de pedidos.",
+    "orderImported": "1 pedido importado",
+    "ordersImported": "{{count}} pedidos importados",
+    "clearFile": "Limpar ficheiro"
+  },
+  "login": {
+    "title": "Simple Picker",
+    "subtitle": "Inicie sessão para continuar",
+    "username": "Utilizador",
+    "password": "Palavra-passe",
+    "signIn": "Iniciar sessão",
+    "signingIn": "A iniciar sessão...",
+    "loginFailed": "Falha no início de sessão"
+  },
+  "userMenu": {
+    "language": "Idioma",
+    "passwordChange": "Alterar palavra-passe",
+    "manageUsers": "Gerir utilizadores",
+    "logout": "Terminar sessão",
+    "administrator": "Administrador",
+    "operator": "Operador",
+    "languages": {
+      "en": "English",
+      "es": "Español",
+      "pt": "Português"
+    }
+  },
+  "passwordChange": {
+    "title": "Alterar palavra-passe",
+    "currentPassword": "Palavra-passe atual",
+    "newPassword": "Nova palavra-passe",
+    "confirmPassword": "Confirmar nova palavra-passe",
+    "changePassword": "Alterar palavra-passe",
+    "changing": "A alterar...",
+    "newPasswordsMismatch": "As novas palavras-passe não coincidem",
+    "passwordTooShort": "A palavra-passe deve ter pelo menos 8 caracteres",
+    "failed": "Falha ao alterar palavra-passe"
+  },
+  "userManagement": {
+    "title": "Gerir utilizadores",
+    "addUser": "Adicionar utilizador",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "username": "Utilizador",
+    "displayName": "Nome de exibição",
+    "password": "Palavra-passe",
+    "passwordHint": "(deixar em branco para manter a atual)",
+    "profile": "Perfil",
+    "operator": "Operador",
+    "administrator": "Administrador",
+    "createUser": "Criar utilizador",
+    "save": "Guardar",
+    "saving": "A guardar...",
+    "deleteConfirm": "Eliminar utilizador \"{{displayName}}\" ({{username}})?",
+    "failedLoad": "Falha ao carregar utilizadores",
+    "failedCreate": "Falha ao criar utilizador",
+    "failedUpdate": "Falha ao atualizar utilizador",
+    "failedDelete": "Falha ao eliminar utilizador"
+  }
+}

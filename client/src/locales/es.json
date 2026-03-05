@@ -1,0 +1,138 @@
+{
+  "nav": {
+    "appName": "Simple Picker"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "cancel": "Cancelar",
+    "back": "Volver",
+    "save": "Guardar",
+    "ok": "Aceptar",
+    "dismiss": "Descartar"
+  },
+  "orderList": {
+    "title": "Lista de pedidos",
+    "subtitle": "Explorar y gestionar pedidos por estado",
+    "pending": "Pendiente",
+    "inProgress": "En curso",
+    "served": "Servido",
+    "cancelled": "Cancelado",
+    "noOrders": "No hay pedidos en esta pestaña",
+    "loading": "Cargando…",
+    "take": "Tomar",
+    "continuePicking": "Continuar picking",
+    "releaseOrder": "Liberar pedido",
+    "resendToPending": "Reenviar a pendiente",
+    "cancel": "Cancelar",
+    "cancelOrder": "Cancelar pedido",
+    "cancelOrderInProgress": "Cancelar pedido en curso",
+    "keepOrder": "Mantener pedido",
+    "cancelConfirm": "¿Está seguro de que desea cancelar este pedido? Se moverá a Cancelado.",
+    "cancelConfirmInProgress": "Antes de cancelar, devuelva los artículos recogidos a su ubicación original. El progreso del pedido se restablecerá y el pedido se moverá a Cancelado.",
+    "lines": "{{served}}/{{total}} líneas",
+    "scanProduct": "Escanear producto",
+    "scanLocation": "Escanear ubicación",
+    "blocked": "Bloqueado",
+    "high": "Alta",
+    "medium": "Media",
+    "low": "Baja"
+  },
+  "dashboard": {
+    "title": "Panel",
+    "subtitle": "Progreso del almacén y acceso rápido",
+    "warehouseProgress": "Progreso del almacén",
+    "ordersPending": "Pedidos pendientes",
+    "completedToday": "Completados hoy",
+    "cancelledToday": "Cancelados hoy",
+    "receivedToday": "Recibidos hoy",
+    "orderList": "Lista de pedidos",
+    "orderListDesc": "Explorar y gestionar pedidos",
+    "orderImport": "Importar pedidos",
+    "orderImportDesc": "Cargar pedidos desde JSON"
+  },
+  "picking": {
+    "back": "Volver",
+    "orderComplete": "Pedido completado",
+    "orderCompleteDesc": "Todos los artículos han sido recogidos. Volverá a la lista de pedidos.",
+    "scanProduct": "Escanear producto",
+    "scanLocation": "Escanear ubicación",
+    "priority": "Prioridad",
+    "servedOrdered": "servido / pedido",
+    "location": "Ubicación",
+    "barcodeLabel": "Entrada de escaneo de código de barras"
+  },
+  "errors": {
+    "unexpected": "Ha ocurrido un error inesperado.",
+    "invalidScan": "Escaneo inválido. El código de barras escaneado no coincide con la línea actual.",
+    "failedUpdatePick": "Error al actualizar la cantidad recogida",
+    "failedCompleteOrder": "Error al completar el pedido",
+    "failedReleaseOrder": "Error al liberar el pedido"
+  },
+  "import": {
+    "invalidJson": "No es un archivo JSON válido.",
+    "title": "Importar pedidos",
+    "subtitle": "Cargar pedidos desde un archivo JSON",
+    "dragDrop": "Arrastre un archivo JSON de pedidos aquí o haga clic para seleccionar",
+    "import": "Importar",
+    "importing": "Importando…",
+    "importFailed": "Error en la importación",
+    "returnToList": "Volverá a la lista de pedidos.",
+    "orderImported": "1 pedido importado",
+    "ordersImported": "{{count}} pedidos importados",
+    "clearFile": "Borrar archivo"
+  },
+  "login": {
+    "title": "Simple Picker",
+    "subtitle": "Inicie sesión para continuar",
+    "username": "Usuario",
+    "password": "Contraseña",
+    "signIn": "Iniciar sesión",
+    "signingIn": "Iniciando sesión...",
+    "loginFailed": "Error al iniciar sesión"
+  },
+  "userMenu": {
+    "language": "Idioma",
+    "passwordChange": "Cambiar contraseña",
+    "manageUsers": "Gestionar usuarios",
+    "logout": "Cerrar sesión",
+    "administrator": "Administrador",
+    "operator": "Operador",
+    "languages": {
+      "en": "English",
+      "es": "Español",
+      "pt": "Português"
+    }
+  },
+  "passwordChange": {
+    "title": "Cambiar contraseña",
+    "currentPassword": "Contraseña actual",
+    "newPassword": "Nueva contraseña",
+    "confirmPassword": "Confirmar nueva contraseña",
+    "changePassword": "Cambiar contraseña",
+    "changing": "Cambiando...",
+    "newPasswordsMismatch": "Las contraseñas nuevas no coinciden",
+    "passwordTooShort": "La contraseña debe tener al menos 8 caracteres",
+    "failed": "Error al cambiar la contraseña"
+  },
+  "userManagement": {
+    "title": "Gestionar usuarios",
+    "addUser": "Añadir usuario",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "username": "Usuario",
+    "displayName": "Nombre para mostrar",
+    "password": "Contraseña",
+    "passwordHint": "(dejar en blanco para mantener la actual)",
+    "profile": "Perfil",
+    "operator": "Operador",
+    "administrator": "Administrador",
+    "createUser": "Crear usuario",
+    "save": "Guardar",
+    "saving": "Guardando...",
+    "deleteConfirm": "¿Eliminar usuario \"{{displayName}}\" ({{username}})?",
+    "failedLoad": "Error al cargar usuarios",
+    "failedCreate": "Error al crear usuario",
+    "failedUpdate": "Error al actualizar usuario",
+    "failedDelete": "Error al eliminar usuario"
+  }
+}

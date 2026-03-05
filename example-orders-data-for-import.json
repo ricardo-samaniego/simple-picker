@@ -1,0 +1,121 @@
+{
+  "_meta": {
+    "models": {
+      "Order": "A customer order to be picked. Has metadata (client, comments, priority, reception date), state (Pending, In Progress, Served, Cancelled), picking type, optional operator reservation, and order lines.",
+      "OrderLine": "A single line within an order. Specifies reference (product), quantity to pick, location code, and quantity already picked.",
+      "Reference": "A product or SKU. Has ID (internal or EAN), description, and optional image URL, comments, or variant data."
+    },
+    "relationships": [
+      "Order has many OrderLines",
+      "OrderLine references one Reference and has a location code",
+      "Order may be reserved by an Operator (reservedByOperatorId)"
+    ]
+  },
+  "orders": [
+    {
+      "id": "ORD-2026-0847",
+      "client": "Mercado Fresco",
+      "receptionDate": "2025-02-25T08:12:00Z",
+      "priority": 1,
+      "comments": "Urgent — delivery before 14:00",
+      "pickingType": "byReference",
+      "lines": [
+        { "referenceId": "REF-8842", "quantity": 4, "quantityPicked": 0, "locationCode": "A-03-12" },
+        { "referenceId": "REF-9201", "quantity": 2, "quantityPicked": 0, "locationCode": "B-01-08" }
+      ]
+    },
+    {
+      "id": "ORD-2026-0846",
+      "client": "Distribuciones Norte",
+      "receptionDate": "2025-02-25T07:45:00Z",
+      "priority": 1,
+      "comments": "",
+      "pickingType": "byLocation",
+      "lines": [
+        { "referenceId": "REF-5512", "quantity": 12, "quantityPicked": 0, "locationCode": "C-02-04" },
+        { "referenceId": "REF-5512", "quantity": 6, "quantityPicked": 0, "locationCode": "A-01-02" }
+      ]
+    },
+    {
+      "id": "ORD-2026-0845",
+      "client": "SuperMart Central",
+      "receptionDate": "2025-02-25T07:22:00Z",
+      "priority": 2,
+      "comments": "Fragile items in lines 2–3",
+      "pickingType": "byReference",
+      "lines": [
+        { "referenceId": "REF-3301", "quantity": 3, "quantityPicked": 3, "locationCode": "D-01-15" },
+        { "referenceId": "REF-4420", "quantity": 1, "quantityPicked": 0, "locationCode": "A-05-03" }
+      ]
+    },
+    {
+      "id": "ORD-2026-0844",
+      "client": "Logística Express",
+      "receptionDate": "2025-02-25T06:58:00Z",
+      "priority": 1,
+      "comments": "",
+      "pickingType": "byLocation",
+      "lines": [
+        { "referenceId": "REF-7710", "quantity": 8, "quantityPicked": 8, "locationCode": "B-04-11" },
+        { "referenceId": "REF-9923", "quantity": 2, "quantityPicked": 1, "locationCode": "E-02-07" }
+      ]
+    },
+    {
+      "id": "ORD-2026-0843",
+      "client": "Alimentos del Sur",
+      "receptionDate": "2025-02-25T06:30:00Z",
+      "priority": 3,
+      "comments": "",
+      "pickingType": "byReference",
+      "lines": [
+        { "referenceId": "REF-1105", "quantity": 5, "quantityPicked": 0, "locationCode": "A-02-09" }
+      ]
+    },
+    {
+      "id": "ORD-2026-0842",
+      "client": "Mercado Fresco",
+      "receptionDate": "2025-02-24T16:20:00Z",
+      "priority": 2,
+      "comments": "",
+      "pickingType": "byReference",
+      "lines": [
+        { "referenceId": "REF-2201", "quantity": 6, "quantityPicked": 6, "locationCode": "C-01-05" },
+        { "referenceId": "REF-3301", "quantity": 4, "quantityPicked": 0, "locationCode": "D-01-15" }
+      ]
+    },
+    {
+      "id": "ORD-2026-0841",
+      "client": "Distribuciones Norte",
+      "receptionDate": "2025-02-24T15:45:00Z",
+      "priority": 1,
+      "comments": "Client requested cancellation — duplicate order",
+      "pickingType": "byLocation",
+      "lines": [
+        { "referenceId": "REF-5512", "quantity": 20, "quantityPicked": 0, "locationCode": "C-02-04" }
+      ]
+    },
+    {
+      "id": "ORD-2026-0840",
+      "client": "SuperMart Central",
+      "receptionDate": "2025-02-24T14:10:00Z",
+      "priority": 3,
+      "comments": "",
+      "pickingType": "byReference",
+      "lines": [
+        { "referenceId": "REF-8842", "quantity": 2, "quantityPicked": 0, "locationCode": "A-03-12" }
+      ]
+    }
+  ],
+  "references": {
+    "REF-8842": { "id": "REF-8842", "description": "Aceite de oliva 1L", "ean": "8412345678901", "imageUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTAj2oav2f7bOZQRZSVjX2ADwtrsdKHZIzJkLXJMLoBxJfhmA-v_l7tQeFSaYcDnud-c1NKj6YAGrQ8oCOPtQ7RC7eHxS6k-Q8L99NC60-EGpvd2Op6O9tsbA" },
+    "REF-9201": { "id": "REF-9201", "description": "Arroz integral 1kg", "ean": "8412345678902", "imageUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR0J2e1R_UrvcqV5RmKVrNJtODV2qtvsSFeRrUxeyXxpf9OqeOaUdIIZUpTe4PHITqcQlp5bj3gFheIDqWNhfVopaKGl3C2ZT_GUTZOKNxflodxi85ROoEz" },
+    "REF-5512": { "id": "REF-5512", "description": "Leche desnatada 1L", "ean": "8412345678903", "imageUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSqyJis3YaAc1G13TOo4JWjkytZD0_3KwHRK47iGCAzvKEJ4Zz73Ft81EFK8jET5VBDD5s7QkhS_KHHlnRJf251yBrSKyKdtw8QTruXVnE978aCzYJfQpcBCQ" },
+    "REF-3301": { "id": "REF-3301", "description": "Tomate triturado 400g", "ean": "8412345678904", "imageUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT9o2zK0PPV56D-aXd05vvw_qjbzG3k2VuJBZ7M8bxgpQxJ8sdhREQla059PJHsIWOcBUW66ezJZijplJs4wGrvEEsnB2kLsQ" },
+    "REF-4420": { "id": "REF-4420", "description": "Conserva atún aceite", "ean": "8412345678905", "imageUrl": "" },
+    "REF-7710": { "id": "REF-7710", "description": "Pasta espagueti 500g", "ean": "8412345678906", "imageUrl": "" },
+    "REF-9923": { "id": "REF-9923", "description": "Café molido 250g", "ean": "8412345678907", "imageUrl": "" },
+    "REF-1105": { "id": "REF-1105", "description": "Harina integral 1kg", "ean": "8412345678908", "imageUrl": "" },
+    "REF-2201": { "id": "REF-2201", "description": "Aceitunas verdes 200g", "ean": "8412345678909", "imageUrl": "" }
+  },
+  "currentOperatorId": "operator"
+}
